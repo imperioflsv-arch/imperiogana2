@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imperio Bet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src='https://connect.facebook.net/en_US/fbevents.js';
+    s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script');
+    fbq('init', '1693616954639144');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1693616954639144&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #8950b8, #301e41);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .neon-bubble {
+      padding: 12px 24px;
+      border-radius: 50px;
+      background: rgba(139, 92, 246, 0.2);
+      border: 2px solid rgba(167, 139, 250, 0.7);
+      box-shadow: 0 0 20px rgba(167, 139, 250, 0.9), inset 0 0 10px rgba(167, 139, 250, 0.4);
+      color: #e0d4ff;
+      font-weight: 800;
+      font-size: 30px;
+      margin-top: 40px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+
+    .clientes {
+      margin-top: 30px;
+      background: rgba(0, 201, 167, 0.8);
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 700;
+      color: white;
+      box-shadow: 0 0 15px rgba(0, 201, 167, 0.6);
+    }
+
+    .marquee {
+      margin-top: 20px;
+      overflow: hidden;
+      width: 90%;
+      max-width: 1000px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(4px);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      white-space: nowrap;
+      animation: scroll 22s linear infinite;
+      padding: 10px 0;
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 16px;
+      background: rgba(167, 139, 250, 0.1);
+      border-radius: 999px;
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: #d6c8ff;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .bonos {
+      margin-top: 40px;
+      width: 90%;
+      max-width: 1100px;
+      text-align: center;
+    }
+
+    .bonos h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .bonos p.sub {
+      color: #ddd;
+      margin-bottom: 24px;
+    }
+
+    .bonos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 20px;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .pill.green { background: #00c85333; color: #00e676; }
+    .pill.yellow { background: #ffd60033; color: #ffeb3b; }
+    .pill.pink { background: #ff408133; color: #ff80ab; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+      background: linear-gradient(135deg, #7dd3fc, #a78bfa);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(167, 139, 250, 0.5);
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .btn img {
+      width: 20px;
+      height: 20px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="neon-bubble">🎰 Imperio Bet</div>
+  <div class="clientes">👥 +10.000 CLIENTES GANANDO todos los días</div>
+
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item">🎰 Ruleta</span>
+      <span class="marquee-item">🍭 Sweet Bonanza</span>
+      <span class="marquee-item">🏛️ Gates of Olympus</span>
+      <span class="marquee-item">🎣 Big Bass Bonanza</span>
+      <span class="marquee-item">🐶 The Dog House</span>
+      <span class="marquee-item">🌟 Starlight Princess</span>
+      <span class="marquee-item">📖 Book of Ra</span>
+      <span class="marquee-item">🍒 Fruit Party</span>
+      <span class="marquee-item">🎰 Ruleta</span>
+      <span class="marquee-item">🍭 Sweet Bonanza</span>
+      <span class="marquee-item">🏛️ Gates of Olympus</span>
+      <span class="marquee-item">🎣 Big Bass Bonanza</span>
+      <span class="marquee-item">🐶 The Dog House</span>
+      <span class="marquee-item">🌟 Starlight Princess</span>
+      <span class="marquee-item">📖 Book of Ra</span>
+      <span class="marquee-item">🍒 Fruit Party</span>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:40px;"><a href="https://wa.me/5491171213577?text=Hola! Quiero mi bono del 100%. Mi nombre es:" target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#25d366,#00e676);color:#fff;font-weight:800;font-size:22px;padding:18px 36px;border-radius:60px;text-decoration:none;box-shadow:0 0 25px rgba(37,211,102,0.6);transition:transform .2s;"><img src='https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png' alt='WhatsApp' style='width:28px;height:28px'/> ¡LO QUIERO!</a></div>
+
+  <section class="bonos">
+    <h2>Elegí tu bono de primera carga</h2>
+    <p class="sub">Promos acumulables con <strong>giros gratis</strong> en slots seleccionadas. Se acreditan automáticamente al realizar tu primer depósito.</p>
+    <div class="bonos-grid">
+      <div class="card">
+        <span class="pill green">+100% en cargas superiores a $100.000</span>
+        <h3>Bono Turbo</h3>
+        <p>Ideal para empezar con banca alta.</p>
+        <a href="https://wa.me/5491171213577?text=Hola! Quiero mi bono del 100%. Mi nombre es:" class="btn" target="_blank">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp"/> Lo quiero!
+        </a>
+      </div>
+      <div class="card">
+        <span class="pill yellow">+75% en cargas entre $10.000-$99.000</span>
+        <h3>Bono Clásico</h3>
+        <p>Equilibrio perfecto entre monto y requisitos.</p>
+        <a href="https://wa.me/5491171213577?text=Hola! Quiero mi bono del 75%. Mi nombre es:" class="btn" target="_blank">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp"/> Lo quiero!
+        </a>
+      </div>
+      <div class="card">
+        <span class="pill pink">+50% en cargas entre $3.000-$9.999</span>
+        <h3>Bono Light</h3>
+        <p>Para probar la plataforma sin compromiso.</p>
+        <a href="https://wa.me/5491171213577?text=Hola! Quiero mi bono del 50%. Mi nombre es:" class="btn" target="_blank">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp"/> Lo quiero!
+        </a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
